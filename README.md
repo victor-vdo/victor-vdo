@@ -101,8 +101,8 @@
 - [Layered (N-Layer)](https://github.com/victor-vdo/library-layered) - Focuses on isolating the business logic from external systems. Uses ports (interfaces) and adapters to handle integration.
 #### Service-Oriented Architectures
 
-- [Microservices]() - Software architecture approach where an application is divided into independent components, each performing specific processes and communicating through APIs.
-- [Monolithic]() - An architecture type where all parts of the application are developed, implemented, and deployed as a single unit, often without distinct modular divisions.
+- [Microservices](https://github.com/victor-vdo/library-microservices) - Software architecture approach where an application is divided into independent components, each performing specific processes and communicating through APIs.
+- [Monolithic](https://github.com/victor-vdo/library-monolithic) - An architecture type where all parts of the application are developed, implemented, and deployed as a single unit, often without distinct modular divisions.
 - [SOA (Service-Oriented Architecture)]() - Predecessor to microservices. Emphasizes reusable services, often using a central bus (ESB) for communication.
 
 #### Cloud-Native Architectures  
