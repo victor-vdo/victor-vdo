@@ -94,7 +94,7 @@
 
 ### Architectures
 #### Layered / Component-Based Architectures
-- [MVC]() - Separation of responsibilities between data (Model), user interface (View), and control logic (Controller) for application development.
+- [MVC](https://github.com/victor-vdo/library-mvc) - Separation of responsibilities between data (Model), user interface (View), and control logic (Controller) for application development.
 - [MVVM]() - A variation of MVC where the ViewModel acts as an intermediary between the View and the Model, facilitating separation of concerns and enabling better state management
 - [Onion]() - Layered structure emphasizing the separation of core domain concepts from the peripheral implementation details, protecting the core from external implementation concerns.
 - [Hexagonal]() - A structure that emphasizes modularity and separation of concerns through division into concentric layers, facilitating integration with external components.
